@@ -1,0 +1,14 @@
+.DS_Store
+.playwright-mcp/
+.pytest_cache/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+src.zip
+pruebas.ipynb
+HANDOFF.md
+Explicit is better than implicit 2.png
